@@ -46,22 +46,6 @@ Separating the header from implementation lets tests compile the library code wi
 
 ### 4. Write unit tests
 
-In `tests/A_tests.cpp`, use GoogleTest macros:
-
-```cpp
-#include <gtest/gtest.h>
-#include "A.hpp"
-
-TEST(TestSuiteName, TestName) {
-    EXPECT_EQ(A::f1(1), 2);
-}
-```
-
-Common assertions:
-- `EXPECT_EQ(actual, expected)` — equality
-- `EXPECT_DOUBLE_EQ(a, b)` — floating point equality
-- `EXPECT_THROW(expr, ExceptionType)` — verify exception is thrown
-- `EXPECT_TRUE(expr)` / `EXPECT_FALSE(expr)` — boolean checks
 
 ### 5. Add mocks for dependencies (e.g. database calls)
 
