@@ -1,0 +1,219 @@
+Start testing: Apr 06 21:21 EDT
+----------------------------------------------------------
+1/8 Testing: AFunctions.F1AddsOne
+1/8 Test: AFunctions.F1AddsOne
+Command: "/Users/ramafaris/Documents/GitHub/UnitTest/myTest/build/unit_tests" "--gtest_filter=AFunctions.F1AddsOne" "--gtest_also_run_disabled_tests"
+Directory: /Users/ramafaris/Documents/GitHub/UnitTest/myTest/build
+"AFunctions.F1AddsOne" start time: Apr 06 21:21 EDT
+Output:
+----------------------------------------------------------
+Running main() from /Users/ramafaris/Documents/GitHub/UnitTest/myTest/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = AFunctions.F1AddsOne
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from AFunctions
+[ RUN      ] AFunctions.F1AddsOne
+[       OK ] AFunctions.F1AddsOne (0 ms)
+[----------] 1 test from AFunctions (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"AFunctions.F1AddsOne" end time: Apr 06 21:21 EDT
+"AFunctions.F1AddsOne" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/8 Testing: AFunctions.F2AddsTwo
+2/8 Test: AFunctions.F2AddsTwo
+Command: "/Users/ramafaris/Documents/GitHub/UnitTest/myTest/build/unit_tests" "--gtest_filter=AFunctions.F2AddsTwo" "--gtest_also_run_disabled_tests"
+Directory: /Users/ramafaris/Documents/GitHub/UnitTest/myTest/build
+"AFunctions.F2AddsTwo" start time: Apr 06 21:21 EDT
+Output:
+----------------------------------------------------------
+Running main() from /Users/ramafaris/Documents/GitHub/UnitTest/myTest/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = AFunctions.F2AddsTwo
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from AFunctions
+[ RUN      ] AFunctions.F2AddsTwo
+[       OK ] AFunctions.F2AddsTwo (0 ms)
+[----------] 1 test from AFunctions (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"AFunctions.F2AddsTwo" end time: Apr 06 21:21 EDT
+"AFunctions.F2AddsTwo" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/8 Testing: AFunctions.F5FloatingDivisionBehavior
+3/8 Test: AFunctions.F5FloatingDivisionBehavior
+Command: "/Users/ramafaris/Documents/GitHub/UnitTest/myTest/build/unit_tests" "--gtest_filter=AFunctions.F5FloatingDivisionBehavior" "--gtest_also_run_disabled_tests"
+Directory: /Users/ramafaris/Documents/GitHub/UnitTest/myTest/build
+"AFunctions.F5FloatingDivisionBehavior" start time: Apr 06 21:21 EDT
+Output:
+----------------------------------------------------------
+Running main() from /Users/ramafaris/Documents/GitHub/UnitTest/myTest/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = AFunctions.F5FloatingDivisionBehavior
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from AFunctions
+[ RUN      ] AFunctions.F5FloatingDivisionBehavior
+[       OK ] AFunctions.F5FloatingDivisionBehavior (0 ms)
+[----------] 1 test from AFunctions (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"AFunctions.F5FloatingDivisionBehavior" end time: Apr 06 21:21 EDT
+"AFunctions.F5FloatingDivisionBehavior" time elapsed: 00:00:00
+----------------------------------------------------------
+
+4/8 Testing: AFunctions.F6PositiveInput
+4/8 Test: AFunctions.F6PositiveInput
+Command: "/Users/ramafaris/Documents/GitHub/UnitTest/myTest/build/unit_tests" "--gtest_filter=AFunctions.F6PositiveInput" "--gtest_also_run_disabled_tests"
+Directory: /Users/ramafaris/Documents/GitHub/UnitTest/myTest/build
+"AFunctions.F6PositiveInput" start time: Apr 06 21:21 EDT
+Output:
+----------------------------------------------------------
+Running main() from /Users/ramafaris/Documents/GitHub/UnitTest/myTest/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = AFunctions.F6PositiveInput
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from AFunctions
+[ RUN      ] AFunctions.F6PositiveInput
+[       OK ] AFunctions.F6PositiveInput (0 ms)
+[----------] 1 test from AFunctions (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"AFunctions.F6PositiveInput" end time: Apr 06 21:21 EDT
+"AFunctions.F6PositiveInput" time elapsed: 00:00:00
+----------------------------------------------------------
+
+5/8 Testing: AFunctions.F6ThrowsOnNegative
+5/8 Test: AFunctions.F6ThrowsOnNegative
+Command: "/Users/ramafaris/Documents/GitHub/UnitTest/myTest/build/unit_tests" "--gtest_filter=AFunctions.F6ThrowsOnNegative" "--gtest_also_run_disabled_tests"
+Directory: /Users/ramafaris/Documents/GitHub/UnitTest/myTest/build
+"AFunctions.F6ThrowsOnNegative" start time: Apr 06 21:21 EDT
+Output:
+----------------------------------------------------------
+Running main() from /Users/ramafaris/Documents/GitHub/UnitTest/myTest/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = AFunctions.F6ThrowsOnNegative
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from AFunctions
+[ RUN      ] AFunctions.F6ThrowsOnNegative
+[       OK ] AFunctions.F6ThrowsOnNegative (0 ms)
+[----------] 1 test from AFunctions (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"AFunctions.F6ThrowsOnNegative" end time: Apr 06 21:21 EDT
+"AFunctions.F6ThrowsOnNegative" time elapsed: 00:00:00
+----------------------------------------------------------
+
+6/8 Testing: AFunctions.F7AppendsText
+6/8 Test: AFunctions.F7AppendsText
+Command: "/Users/ramafaris/Documents/GitHub/UnitTest/myTest/build/unit_tests" "--gtest_filter=AFunctions.F7AppendsText" "--gtest_also_run_disabled_tests"
+Directory: /Users/ramafaris/Documents/GitHub/UnitTest/myTest/build
+"AFunctions.F7AppendsText" start time: Apr 06 21:21 EDT
+Output:
+----------------------------------------------------------
+Running main() from /Users/ramafaris/Documents/GitHub/UnitTest/myTest/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = AFunctions.F7AppendsText
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from AFunctions
+[ RUN      ] AFunctions.F7AppendsText
+[       OK ] AFunctions.F7AppendsText (0 ms)
+[----------] 1 test from AFunctions (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"AFunctions.F7AppendsText" end time: Apr 06 21:21 EDT
+"AFunctions.F7AppendsText" time elapsed: 00:00:00
+----------------------------------------------------------
+
+7/8 Testing: BFunctions.G1CallsAF8Path
+7/8 Test: BFunctions.G1CallsAF8Path
+Command: "/Users/ramafaris/Documents/GitHub/UnitTest/myTest/build/unit_tests" "--gtest_filter=BFunctions.G1CallsAF8Path" "--gtest_also_run_disabled_tests"
+Directory: /Users/ramafaris/Documents/GitHub/UnitTest/myTest/build
+"BFunctions.G1CallsAF8Path" start time: Apr 06 21:21 EDT
+Output:
+----------------------------------------------------------
+Running main() from /Users/ramafaris/Documents/GitHub/UnitTest/myTest/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = BFunctions.G1CallsAF8Path
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from BFunctions
+[ RUN      ] BFunctions.G1CallsAF8Path
+[       OK ] BFunctions.G1CallsAF8Path (0 ms)
+[----------] 1 test from BFunctions (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"BFunctions.G1CallsAF8Path" end time: Apr 06 21:21 EDT
+"BFunctions.G1CallsAF8Path" time elapsed: 00:00:00
+----------------------------------------------------------
+
+8/8 Testing: BFunctions.G1WithMockedDatabase
+8/8 Test: BFunctions.G1WithMockedDatabase
+Command: "/Users/ramafaris/Documents/GitHub/UnitTest/myTest/build/unit_tests" "--gtest_filter=BFunctions.G1WithMockedDatabase" "--gtest_also_run_disabled_tests"
+Directory: /Users/ramafaris/Documents/GitHub/UnitTest/myTest/build
+"BFunctions.G1WithMockedDatabase" start time: Apr 06 21:21 EDT
+Output:
+----------------------------------------------------------
+Running main() from /Users/ramafaris/Documents/GitHub/UnitTest/myTest/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = BFunctions.G1WithMockedDatabase
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from BFunctions
+[ RUN      ] BFunctions.G1WithMockedDatabase
+[       OK ] BFunctions.G1WithMockedDatabase (0 ms)
+[----------] 1 test from BFunctions (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"BFunctions.G1WithMockedDatabase" end time: Apr 06 21:21 EDT
+"BFunctions.G1WithMockedDatabase" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Apr 06 21:21 EDT

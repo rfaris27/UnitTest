@@ -1,0 +1,9 @@
+AFunctions.F1AddsOne 1 0.00709975
+AFunctions.F2AddsTwo 1 0.00660188
+AFunctions.F5FloatingDivisionBehavior 1 0.00645358
+AFunctions.F6PositiveInput 1 0.00682925
+AFunctions.F6ThrowsOnNegative 1 0.00699863
+AFunctions.F7AppendsText 1 0.00668562
+BFunctions.G1CallsAF8Path 1 0.00657787
+BFunctions.G1WithMockedDatabase 1 0.00634021
+---
